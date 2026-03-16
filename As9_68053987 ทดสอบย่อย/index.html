@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>As8_68053987 Pavarisa Somee</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+    <img src="logospu.jpg" alt="SPU Logo" class="logo">
+</a>
+             <!-- สร้างปุ่มสำหรับ เปิด/ปิดเมนู    บอก Bootstrap ว่า ปุ่มนี้ใช้ยุบหรือขยายเมนู  ระบุว่า ปุ่มนี้จะควบคุมเมนูที่มี id = navbar1 -->
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar1">
+                <!-- แสดง ไอคอน 3 ขีด (☰ Hamburger Menu) -->
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+        <!-- ส่วนนี้คือ พื้นที่เก็บเมนูของ Navbar ที่สามารถ ยุบ–ขยายได้ และแสดงรายการเมนูหลายรายการ โดยจัดเมนูไปทางด้านขวา -->
+        <div id="navbar1" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+                <!-- nav-item → กำหนดให้เป็น รายการเมนูแต่ละรายการ -->
+                <li class="nav-item">
+                    <a href="#" class="nav-link">หน้าแรก</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">เกี่ยวกับเรา</a>
+                </li>
+                <!-- <li class="nav-item">
+                    <a href="#" class="nav-link">ติดต่อเรา</a>
+                </li> -->
+               <li class="nav-item">
+                    <a class="nav-link" data-bs-toggle="modal" data-bs-target="#myModal">ติดต่อเรา</a>
+                </li> 
+            </ul>
+        </div>
+    </nav> 
+
+
+  <div class="banner">
+    <div class="text-center">
+      <h1>“Movie Experiences That Bring Every Story to Life.”</h1>
+      
+    </div>
+  </div>
+ <div class="modal fade" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h4 class="modal-title">ติดต่อเรา</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form>
+ <div class="mb-3">
+            <label class="form-label">ชื่อ - นามสกุล</label>
+            <input type="text" class="form-control" placeholder="กรุณากรอกชื่อของคุณ">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">อีเมล</label>
+            <input type="email" class="form-control" placeholder="กรุณากรอกอีเมลของคุณ">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">รายละเอียด</label>
+            <textarea class="form-control" rows="5"></textarea>
+          </div>
+
+        </form>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">ยกเลิก</button>
+        <button class="btn btn-success">ส่งข้อความ</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- เนื้อหาหลัก (Main Content) -->
+  <section id="services" class="container">
+    <section class="movie-section">
+    <h2>🎬 ดูภาพยนตร์แนะนำ</h2>
+    <p>ค้นพบเรื่องราวสุดเข้มข้นจากภาพยนตร์หลากหลายแนวในที่เดียว</p>
+</section>
+    </div>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="raze.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="card-title"> Chainsaw Man - The Movie: Reze Arc</h5>
+            <p class="card-text">แอนิแมชันที่ดัดแปลงจากมังงะชื่อดัง</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie1">
+ดูเพิ่มเติม
+</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="23270.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="card-title">Tron: Ares </h5>
+            <p class="card-text">ภาพยนตร์ไซไฟที่นำผู้ชมไปสู่โลกดิจิทัลที่น่าตื่นเต้น</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie2">
+ดูเพิ่มเติม
+</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow">
+          <img src="25446.jpg" class="card-img-top">
+          <div class="card-body text-center">
+            <h5 class="card-title">Ghostface Scream 7</h5>
+            <p class="card-text">ภาพยนตร์ระทึกขวัญที่นำผู้ชมไปสู่โลกแห่งความกลัว</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#movie3">
+ดูเพิ่มเติม
+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ <div class="modal fade" id="movie1">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">Chainsaw Man - Reze Arc</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+<p><b>ประเภท:</b> Action / Anime</p>
+<p><b>ผู้กำกับ:</b> Tatsuya Yoshihara</p>
+<p><b>นักแสดงนำ:</b> denji and raze</p>
+<p><b>เรื่องย่อ:</b> เรื่องราวของ Denji ที่ได้พบกับหญิงสาวลึกลับชื่อ Reze ผู้เข้ามาเปลี่ยนชีวิตของเขา ท่ามกลางการต่อสู้กับปีศาจและองค์กรลับ ความสัมพันธ์ระหว่างทั้งสองกลับซ่อนความจริงที่อันตรายไว้ เมื่ออดีตและภารกิจของ Reze ถูกเปิดเผย การต่อสู้ครั้งใหญ่ก็เริ่มต้นขึ้น</p>
+</div>
+
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button>
+</div>
+
+</div>
+</div>
+</div>
+<div class="modal fade" id="movie2">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">Tron: Ares</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+<p><b>ประเภท:</b> Sci-Fi</p>
+<p><b>ผู้กำกับ:</b> Joachim Rønning</p>
+<p><b>นักแสดงนำ:</b> Jared Leto</p>
+<p><b>เรื่องย่อ:</b> โลกดิจิทัลของ Tron กลับมาอีกครั้งพร้อมกับ AI ตัวใหม่ที่ทรงพลังชื่อว่า Ares ซึ่งถูกส่งออกมายังโลกมนุษย์ ภารกิจของมันอาจเปลี่ยนแปลงความสัมพันธ์ระหว่างมนุษย์และเทคโนโลยีไปตลอดกาล ขณะที่ผู้คนต้องเผชิญหน้ากับอันตรายและความลับที่ซ่อนอยู่ในโลกไซเบอร์</p>
+</div>
+
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button>
+</div>
+
+</div>
+</div>
+</div>
+<div class="modal fade" id="movie3">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">Scream 7</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+<p><b>ประเภท:</b> Horror</p>
+<p><b>ผู้กำกับ:</b> Christopher Landon</p>
+<p><b>นักแสดงนำ:</b> Neve Campbell</p>
+<p><b>เรื่องย่อ:</b> Ghostface กลับมาอีกครั้งพร้อมการฆาตกรรมลึกลับที่สร้างความหวาดกลัวให้กับเมืองเล็ก ๆ แห่งหนึ่ง กลุ่มวัยรุ่นต้องร่วมมือกันไขปริศนาและหาตัวผู้ร้ายที่ซ่อนอยู่เบื้องหลังหน้ากากสยองขวัญนี้ ก่อนที่เหตุการณ์จะทวีความรุนแรงมากขึ้นและมีเหยื่อรายใหม่เพิ่มขึ้น</p>
+</div>
+
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button>
+</div>
+
+</div>
+</div>
+</div>
+
+  
+<footer class="footer">
+
+<div class="container text-center">
+
+<p class="copyright">© 2025 Movie By Pavarisa Somee 68053987</p>
+
+<div class="social-icons">
+
+<a href="https://facebook.com" target="_blank">
+<i class="bi bi-facebook"></i>
+</a>
+
+<a href="https://instagram.com" target="_blank">
+<i class="bi bi-instagram"></i>
+</a>
+
+<a href="https://line.me" target="_blank">
+<i class="bi bi-line"></i>
+</a>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+const cards = document.querySelectorAll(".card");
+
+window.addEventListener("scroll",()=>{
+cards.forEach(card=>{
+const top = card.getBoundingClientRect().top;
+if(top < window.innerHeight-100){
+card.style.opacity="1";
+card.style.transform="translateY(0)";
+}
+});
+});
+
+</script>
+</body>
+</html>

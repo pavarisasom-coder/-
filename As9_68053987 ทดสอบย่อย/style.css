@@ -1,0 +1,188 @@
+
+.html{
+scroll-behavior:smooth;
+}
+
+/* Navbar */
+.navbar{
+backdrop-filter: blur(8px);
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Banner */
+.banner{
+background-image:url('22738.jpg');
+background-size:cover;
+background-position:center;
+height:450px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+/* dark overlay */
+.banner::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.45);
+}
+
+.banner .text-center{
+position:relative;
+z-index:2;
+}
+
+.banner h1{
+font-size:3rem;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+/* button animation */
+.banner .btn{
+transition:0.3s;
+}
+
+.banner .btn:hover{
+transform:scale(1.1);
+}
+
+/* Services section */
+#services{
+margin-top:70px;
+}
+
+/* Cards */
+.card{
+border:none;
+border-radius:12px;
+overflow:hidden;
+transition:0.4s;
+}
+
+.card img{
+height:220px;
+object-fit:cover;
+}
+
+/* Hover effect */
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 12px 25px rgba(0,0,0,0.3);
+}
+
+/* button */
+.card .btn{
+transition:0.3s;
+}
+
+.card .btn:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+.footer{
+background:#111;
+padding:30px 0;
+color:white;
+}
+
+.footer .copyright{
+margin-bottom:15px;
+font-size:18px;
+}
+
+.social-icons a{
+color:white;
+font-size:28px;
+margin:0 15px;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+color:#0d6efd;
+transform:scale(1.2);
+}
+.card{
+opacity:0;
+transform:translateY(40px);
+transition:0.6s;
+}
+
+.logo{
+height:40px;
+width:auto;
+}
+/* ABOUT PAGE */
+/* ABOUT PAGE IMPROVE */
+
+/* ABOUT PAGE STYLE */
+
+body{
+background:linear-gradient(135deg,#1f2937,#374151);
+min-height:100vh;
+}
+
+.about-container{
+background:white;
+padding:60px;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.about-container h2{
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.about-container h3{
+color:#0d6efd;
+margin-bottom:20px;
+font-weight:bold;
+}
+
+.about-container p{
+color:#555;
+line-height:1.8;
+max-width:700px;
+margin:auto;
+margin-bottom:15px;
+}
+
+.btn-primary{
+margin-top:15px;
+padding:10px 30px;
+border-radius:10px;
+font-weight:500;
+}
+.movie-section{
+color:white;
+}
+
+.movie-section{
+text-align:center;
+padding:60px 20px;
+}
+
+.movie-section h2{
+color:white;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.movie-section p{
+color:#e5e7eb;
+max-width:700px;
+margin:auto;
+}
