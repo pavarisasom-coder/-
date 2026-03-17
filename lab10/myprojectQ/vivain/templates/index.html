@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(to right, #e3f2fd, #ffffff);
+            margin: 0;
+            padding: 0;
+        }
+
+        h2 {
+            text-align: center;
+            color: #6a1b9a;
+            margin-top: 30px;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            margin-top: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        thead {
+            background: #6a1b9a;
+            color: white;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background: #f3e5f5;
+        }
+
+        tr:hover {
+            background: #e1bee7;
+            transition: 0.3s;
+        }
+
+        th {
+            text-transform: uppercase;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 6px;
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+        }
+
+        .btn-edit {
+            background: #ff9800;
+        }
+
+        .btn-delete {
+            background: #f44336;
+        }
+
+        .btn:hover {
+            opacity: 0.8;
+        }
+
+        .no-data {
+            padding: 15px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    {% block content %}
+    <h2 style="color: blueviolet;">ยินดีต้อนรับสู่ประชากร</h2>
+    <table class="table table-hover">
+        <thead>
+            <tr>
+                <th scope="col">รหัสประชากร</th>
+                <th scope="col">ชื่อประชากร</th>
+                <th scope="col">อายุ</th>
+                <th scope="col">แก้ไข</th>
+                <th scope="col">ลบ</th>
+            </tr>
+        </thead>
+        {% endblock %}
+        <tbody>
+            {% for person in all_persons %}
+            <tr>
+                <th scope="row">{{ person.id }}</th>
+                <td>{{ person.name }}</td>
+                <td>{{ person.age }}</td>
+                <td><a href="#">แก้ไข</a></td>
+                <td><a href="#">ลบ</a></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
